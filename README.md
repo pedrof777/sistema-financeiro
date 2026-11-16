@@ -3,7 +3,7 @@
 Sistema de gestão financeira pessoal com isolamento completo de dados por usuário.
 Desenvolvido com **Spring Boot 3.5.15** e **Java 21**.
 
-## 📋 O que o sistema faz
+##  O que o sistema faz
 
 - Controle de **contas bancárias**, **categorias** e **transações**
 - Isolamento total por usuário — nenhuma query roda sem validar ownership, 
@@ -12,7 +12,7 @@ Desenvolvido com **Spring Boot 3.5.15** e **Java 21**.
   sem campo denormalizado — garante consistência mesmo após updates
 - Valores monetários com **BigDecimal** (precisão exata, sem erro de arredondamento)
 
-## 🏗️ Arquitetura
+##  Arquitetura
 
 - Padrão **Controller → Service → Repository**
 - Interfaces e implementações separadas em todos os services
@@ -20,7 +20,7 @@ Desenvolvido com **Spring Boot 3.5.15** e **Java 21**.
 - **Records** (Java 17+) para imutabilidade
 - **Lombok** para reduzir boilerplate
 
-## 🔒 Segurança
+##  Segurança
 
 - Spring Security 6 com autenticação **stateless (JWT)**
 - **BCrypt** para hash de senhas
@@ -28,19 +28,19 @@ Desenvolvido com **Spring Boot 3.5.15** e **Java 21**.
 - Usuário autenticado extraído do token via `@AuthenticationPrincipal` 
   (nunca do corpo da requisição — evita spoofing de identidade)
 
-## ✅ Testes
+##  Testes
 
 JUnit 5 + Mockito cobrindo:
 - Services (`ContaService`, `CategoriaService`, `TransacaoService`)
 - Camada HTTP (`TransacaoController` via MockMvc)
 - Cenários de segurança multi-tenant e cálculo de saldo com múltiplas transações
 
-## 🛠️ Tecnologias
+##  Tecnologias
 
 Java 21 · Spring Boot 3.5.15 · Spring Security 6 · Spring Data JPA · JJWT · 
 PostgreSQL · Docker Compose · Lombok · JUnit 5 + Mockito · Maven
 
-## 🚀 Como rodar
+##  Como rodar
 
 ### Pré-requisitos
 - Java 21+
