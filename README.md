@@ -1,4 +1,4 @@
-# Financeiro Service — Sistema Financeiro Multi-Tenant com JWT
+# Sistema financeiro — Sistema financeiro Multi-Tenant com JWT
 
 Sistema de gestão financeira pessoal com isolamento completo de dados por usuário.
 Desenvolvido com **Spring Boot 3.5.15** e **Java 21**.
